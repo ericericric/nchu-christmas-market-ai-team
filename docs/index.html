@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中興大學耶誕市集 Christmas Market</title>
+<style>
+:root{--navy:#0b1630;--navy2:#13244a;--red:#c0392b;--green:#1f7a4d;--gold:#d4af37;--text:#f3efe6}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--text);
+  background:linear-gradient(180deg,var(--navy),var(--navy2));min-height:100vh;line-height:1.7}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),
+  radial-gradient(2px 2px at 140px 90px,#fff,transparent),radial-gradient(1.5px 1.5px at 80px 160px,#fff,transparent),
+  radial-gradient(2px 2px at 200px 20px,#fff,transparent);background-size:240px 200px;animation:snow 14s linear infinite}
+@keyframes snow{to{background-position:-40px 200px}}
+@media(prefers-reduced-motion:reduce){body::before{animation:none}}
+header{text-align:center;padding:72px 20px 40px}
+h1{margin:0;font-size:clamp(28px,6vw,48px);color:var(--gold);letter-spacing:.05em}
+.sub{margin:10px 0 0;font-size:18px}
+.badge{display:inline-block;margin-top:16px;padding:4px 14px;border:1px solid var(--gold);border-radius:99px;font-size:13px;color:var(--gold)}
+main{max-width:1000px;margin:0 auto;padding:0 20px 60px;position:relative}
+h2{margin:48px 0 16px;padding-left:12px;border-left:5px solid var(--red);font-size:24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{display:block;padding:18px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+  color:inherit;text-decoration:none;transition:transform .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.card b{color:var(--gold);display:block;margin-bottom:4px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+figure{margin:0}
+figure img,figure video{width:100%;border-radius:12px;display:block;background:#000}
+figcaption{margin-top:6px;font-size:14px;opacity:.85;text-align:center}
+.videos{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+.videos figure{width:min(320px,100%)}
+.ph{display:flex;align-items:center;justify-content:center;min-height:200px;padding:16px;text-align:center;
+  border:2px dashed rgba(255,255,255,.3);border-radius:12px;font-size:14px;opacity:.7}
+ol{padding-left:22px}li{margin:6px 0}
+footer{text-align:center;padding:30px 20px 50px;font-size:13px;opacity:.7}
+</style>
+</head>
+<body>
+<header>
+  <h1>中興大學耶誕市集 Christmas Market</h1>
+  <p class="sub">2026 年 12 月 24 日（四）至 25 日（五）｜國立中興大學惠蓀堂外廣場</p>
+  <span class="badge">AI 團隊協作企劃・模擬專案</span>
+</header>
+<main>
+  <h2>企劃成果</h2>
+  <div class="cards">
+    <a class="card" href="https://github.com/ericericric/nchu-christmas-market-ai-team/blob/main/01-deliverables/企劃書.md"><b>活動企劃書</b>九章加三個附錄</a>
+    <a class="card" href="https://github.com/ericericric/nchu-christmas-market-ai-team/blob/main/01-deliverables/兩日流程表.md"><b>兩日流程表</b>12/24、12/25 逐時執行表</a>
+    <a class="card" href="https://github.com/ericericric/nchu-christmas-market-ai-team"><b>專案內容與過程</b>驗收、盲評與流程紀錄</a>
+  </div>
+
+  <h2>海報與宣傳單</h2>
+  <div class="gallery">
+    <figure><img data-file="media/poster.jpg" src="media/poster.jpg" alt="活動海報"><figcaption>活動海報</figcaption></figure>
+    <figure><img data-file="media/flyer-front.jpg" src="media/flyer-front.jpg" alt="宣傳單正面"><figcaption>宣傳單正面</figcaption></figure>
+    <figure><img data-file="media/flyer-back.jpg" src="media/flyer-back.jpg" alt="宣傳單背面"><figcaption>宣傳單背面</figcaption></figure>
+  </div>
+
+  <h2>兩個主打攤短影片</h2>
+  <div class="videos">
+    <figure><video data-file="media/p8.mp4" src="media/p8.mp4" controls playsinline preload="metadata"></video><figcaption>P8 興大郵戳所</figcaption></figure>
+    <figure><video data-file="media/p4.mp4" src="media/p4.mp4" controls playsinline preload="metadata"></video><figcaption>P4 雪夜信箱熱可可舖</figcaption></figure>
+  </div>
+
+  <h2>AI 團隊怎麼做出來的</h2>
+  <ol>
+    <li>情境設定書：把場地與營運條件寫成編號假設，最後整理成待確認事項。</li>
+    <li>攤位發想：四個類別各 2 個原型，共 8 個。</li>
+    <li>盲評：原型匿名，三位模型評審加老闆打分。</li>
+    <li>主打攤討論：四個角色兩輪辯論，老闆裁決，選出郵戳所與熱可可舖。</li>
+    <li>全案規劃：獨立規劃、交叉檢視、整合、修正，審查官三輪驗收。</li>
+    <li>圖片與影片提示詞：只拍物件與場地，無人物。</li>
+  </ol>
+</main>
+<footer>本專案內容由 AI 生成，場地、許可與數字皆為模擬假設。</footer>
+<script>
+function ph(el){var d=document.createElement('div');d.className='ph';d.textContent='尚未上傳：'+el.dataset.file;el.replaceWith(d);}
+document.querySelectorAll('[data-file]').forEach(function(el){
+  el.addEventListener('error',function(){ph(el)},{once:true});
+  if(el.tagName==='IMG'&&el.complete&&el.naturalWidth===0)ph(el);
+});
+</script>
+</body>
+</html>

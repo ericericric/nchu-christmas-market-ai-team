@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.env
+claude_desktop_config.json

@@ -1,0 +1,129 @@
+{
+ "weights": {
+  "boss": 0.4,
+  "terra": 0.2,
+  "flash": 0.2,
+  "luna": 0.2
+ },
+ "rater_errors": {
+  "luna": "Client error '400 Bad Request' for url 'https://api.chatanywhere.org/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+ },
+ "ranking": [
+  {
+   "label": "P8",
+   "name": "興大郵戳所",
+   "category": "文創",
+   "author": "flash",
+   "scores": {
+    "terra": 4.6,
+    "flash": 4.1,
+    "boss": 4.4
+   },
+   "total": 4.47,
+   "excluded_self": [
+    "flash"
+   ]
+  },
+  {
+   "label": "P3",
+   "name": "雪球郵局：耶誕信件工坊",
+   "category": "手作",
+   "author": "luna",
+   "scores": {
+    "terra": 4.4,
+    "flash": 3.6,
+    "boss": 4.3
+   },
+   "total": 4.15,
+   "excluded_self": []
+  },
+  {
+   "label": "P4",
+   "name": "雪夜信箱熱可可舖",
+   "category": "美食",
+   "author": "flash",
+   "scores": {
+    "terra": 3.8,
+    "flash": 3.8,
+    "boss": 4.2
+   },
+   "total": 4.07,
+   "excluded_self": [
+    "flash"
+   ]
+  },
+  {
+   "label": "P5",
+   "name": "冬日掛飾實驗室",
+   "category": "手作",
+   "author": "luna",
+   "scores": {
+    "terra": 4.2,
+    "flash": 3.4,
+    "boss": 3.9
+   },
+   "total": 3.85,
+   "excluded_self": []
+  },
+  {
+   "label": "P7",
+   "name": "雪夜木屑工坊",
+   "category": "文創",
+   "author": "flash",
+   "scores": {
+    "terra": 3.9,
+    "flash": 3.7,
+    "boss": 3.8
+   },
+   "total": 3.83,
+   "excluded_self": [
+    "flash"
+   ]
+  },
+  {
+   "label": "P1",
+   "name": "雪球郵差節慶包裝站",
+   "category": "節慶商品",
+   "author": "luna",
+   "scores": {
+    "terra": 3.8,
+    "flash": 3.4,
+    "boss": 3.9
+   },
+   "total": 3.75,
+   "excluded_self": []
+  },
+  {
+   "label": "P6",
+   "name": "雪橇脆皮吉拿棒站",
+   "category": "美食",
+   "author": "flash",
+   "scores": {
+    "terra": 3.8,
+    "flash": 3.8,
+    "boss": 3.5
+   },
+   "total": 3.6,
+   "excluded_self": [
+    "flash"
+   ]
+  },
+  {
+   "label": "P2",
+   "name": "倒數儀式小物補給站",
+   "category": "節慶商品",
+   "author": "luna",
+   "scores": {
+    "terra": 3.4,
+    "flash": 2.8,
+    "boss": 3.1
+   },
+   "total": 3.1,
+   "excluded_self": []
+  }
+ ],
+ "suggested_pair": [
+  "P8",
+  "P3"
+ ]
+}
