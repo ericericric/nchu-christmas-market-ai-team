@@ -1,87 +1,830 @@
 <!doctype html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>中興大學耶誕市集 Christmas Market</title>
-<style>
-:root{--navy:#0b1630;--navy2:#13244a;--red:#c0392b;--green:#1f7a4d;--gold:#d4af37;--text:#f3efe6}
-*{box-sizing:border-box}
-body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--text);
-  background:linear-gradient(180deg,var(--navy),var(--navy2));min-height:100vh;line-height:1.7}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
-  background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),
-  radial-gradient(2px 2px at 140px 90px,#fff,transparent),radial-gradient(1.5px 1.5px at 80px 160px,#fff,transparent),
-  radial-gradient(2px 2px at 200px 20px,#fff,transparent);background-size:240px 200px;animation:snow 14s linear infinite}
-@keyframes snow{to{background-position:-40px 200px}}
-@media(prefers-reduced-motion:reduce){body::before{animation:none}}
-header{text-align:center;padding:72px 20px 40px}
-h1{margin:0;font-size:clamp(28px,6vw,48px);color:var(--gold);letter-spacing:.05em}
-.sub{margin:10px 0 0;font-size:18px}
-.badge{display:inline-block;margin-top:16px;padding:4px 14px;border:1px solid var(--gold);border-radius:99px;font-size:13px;color:var(--gold)}
-main{max-width:1000px;margin:0 auto;padding:0 20px 60px;position:relative}
-h2{margin:48px 0 16px;padding-left:12px;border-left:5px solid var(--red);font-size:24px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.card{display:block;padding:18px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
-  color:inherit;text-decoration:none;transition:transform .15s}
-.card:hover{transform:translateY(-3px);border-color:var(--gold)}
-.card b{color:var(--gold);display:block;margin-bottom:4px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-figure{margin:0}
-figure img,figure video{width:100%;border-radius:12px;display:block;background:#000}
-figcaption{margin-top:6px;font-size:14px;opacity:.85;text-align:center}
-.videos{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
-.videos figure{width:min(320px,100%)}
-.ph{display:flex;align-items:center;justify-content:center;min-height:200px;padding:16px;text-align:center;
-  border:2px dashed rgba(255,255,255,.3);border-radius:12px;font-size:14px;opacity:.7}
-ol{padding-left:22px}li{margin:6px 0}
-footer{text-align:center;padding:30px 20px 50px;font-size:13px;opacity:.7}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14243a">
+  <meta name="description" content="中興大學耶誕市集 Christmas Market 2026｜12/24–12/25 國立中興大學惠蓀堂外廣場。來興大雪夜小鎮，找你的雪夜信件。">
+  <title>興大雪夜小鎮｜中興大學耶誕市集 Christmas Market 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&family=Ubuntu:ital,wght@0,500;0,700;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #14243a;
+      --navy-deep: #0c1726;
+      --paper: #f4f5f2;
+      --paper-warm: #eae4d8;
+      --ink: #1b2734;
+      --muted: #5c6773;
+      --red: #b9473e;
+      --green: #2f5d46;
+      --gold: #d5b36a;
+      --cocoa: #6b4032;
+      --line: rgba(20, 36, 58, 0.14);
+      --font-main: "Ubuntu", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      --content: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: var(--font-main);
+      font-weight: 500;
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, strong, .nav-links a, .brand-name, .btn-primary, .stamp-badge {
+      font-family: var(--font-main);
+      font-weight: 700;
+    }
+    a { color: inherit; text-decoration: none; }
+    img, video { max-width: 100%; display: block; }
+
+    /* Top Accent Bar */
+    .topline {
+      height: 5px;
+      background: linear-gradient(90deg, var(--red) 0 33.33%, var(--gold) 33.33% 66.66%, var(--green) 66.66%);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(244, 245, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap {
+      width: min(var(--content), calc(100% - 48px));
+      min-height: 74px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border: 2px solid var(--red);
+      color: var(--red);
+      font-size: 18px;
+      font-weight: 700;
+      transform: rotate(-8deg);
+      background: #fff;
+    }
+    .brand-name {
+      font-size: 15px;
+      letter-spacing: 0.06em;
+      line-height: 1.25;
+      color: var(--navy);
+    }
+    .brand-name span {
+      display: block;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 0.16em;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(16px, 2.8vw, 32px);
+    }
+    .nav-links a {
+      font-size: 13px;
+      color: var(--navy);
+      letter-spacing: 0.04em;
+      transition: color 0.2s ease;
+    }
+    .nav-links a:hover { color: var(--red); }
+    .nav-cta {
+      padding: 9px 16px;
+      background: var(--navy);
+      color: var(--paper) !important;
+      border-radius: 2px;
+    }
+    .nav-cta:hover { background: var(--red); }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: var(--navy);
+      color: var(--paper);
+      overflow: hidden;
+      padding: 72px 0 96px;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 640px;
+      height: 640px;
+      right: -180px;
+      top: -220px;
+      border: 1px solid rgba(213, 179, 106, 0.2);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-inner {
+      width: min(var(--content), calc(100% - 48px));
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      align-items: center;
+      gap: clamp(32px, 5vw, 72px);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 20px;
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 32px;
+      height: 2px;
+      background: var(--gold);
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(46px, 6.4vw, 84px);
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 span {
+      display: block;
+      margin-top: 14px;
+      color: var(--gold);
+      font-size: 0.42em;
+      letter-spacing: 0.04em;
+    }
+    .hero-copy {
+      max-width: 480px;
+      margin: 24px 0 0;
+      color: rgba(244, 245, 242, 0.85);
+      font-size: 15px;
+      line-height: 1.85;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 32px;
+      margin-top: 34px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(244, 245, 242, 0.2);
+    }
+    .meta-item small {
+      display: block;
+      color: var(--gold);
+      font-size: 10px;
+      letter-spacing: 0.16em;
+    }
+    .meta-item strong {
+      display: block;
+      margin-top: 4px;
+      font-size: 15px;
+      color: #fff;
+    }
+
+    /* Tilted Hero Visual */
+    .hero-art {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      padding: 20px 0;
+    }
+    .hero-poster-wrap {
+      position: relative;
+      width: min(100%, 400px);
+      padding: 12px;
+      background: var(--paper);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45);
+      transform: rotate(-2.5deg);
+      transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .hero-poster-wrap:hover {
+      transform: rotate(0deg) scale(1.02);
+    }
+    .hero-poster-wrap::before {
+      content: "";
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%) rotate(2deg);
+      width: 110px;
+      height: 28px;
+      background: rgba(213, 179, 106, 0.85);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      z-index: 3;
+    }
+    .hero-poster-wrap img {
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+    }
+    .stamp-badge {
+      position: absolute;
+      right: -18px;
+      bottom: 24px;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: var(--red);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.25;
+      border: 2px dashed rgba(255, 255, 255, 0.7);
+      outline: 5px solid var(--red);
+      transform: rotate(12deg);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+      z-index: 4;
+    }
+    .stamp-badge small {
+      display: block;
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      opacity: 0.9;
+    }
+
+    /* Quick Facts Strip */
+    .quick-facts {
+      background: var(--paper-warm);
+      border-bottom: 1px solid var(--line);
+    }
+    .facts-inner {
+      width: min(var(--content), calc(100% - 48px));
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+    .fact {
+      padding: 24px 20px;
+      border-left: 1px solid var(--line);
+    }
+    .fact:last-child { border-right: 1px solid var(--line); }
+    .fact small {
+      display: block;
+      color: var(--red);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+    }
+    .fact strong {
+      display: block;
+      margin-top: 6px;
+      font-size: 18px;
+      color: var(--navy);
+    }
+
+    /* Section Common */
+    .section {
+      width: min(var(--content), calc(100% - 48px));
+      margin: auto;
+      padding: 96px 0;
+    }
+    .section-head {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      align-items: end;
+      gap: 32px;
+      margin-bottom: 56px;
+    }
+    .section-index {
+      color: var(--red);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+    }
+    .section h2 {
+      margin: 8px 0 0;
+      color: var(--navy);
+      font-size: clamp(34px, 4.5vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+    .section-intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.9;
+      max-width: 520px;
+      justify-self: end;
+    }
+
+    /* Staggered Booths Section */
+    .booths {
+      background: var(--green);
+      color: var(--paper);
+    }
+    .booths .section-index { color: var(--gold); }
+    .booths h2 { color: var(--paper); }
+    .booths .section-intro { color: rgba(244, 245, 242, 0.8); }
+
+    .booth-spread {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 42px;
+      align-items: start;
+    }
+    .booth-card {
+      background: var(--paper);
+      color: var(--ink);
+      padding: 16px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25);
+      transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .booth-card.left {
+      transform: rotate(-1.5deg);
+    }
+    .booth-card.right {
+      margin-top: 48px;
+      transform: rotate(1.5deg);
+    }
+    .booth-card:hover {
+      transform: rotate(0deg) translateY(-6px);
+      z-index: 5;
+    }
+    .booth-media {
+      overflow: hidden;
+      background: #d8d0c1;
+    }
+    .booth-media img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .booth-card:hover .booth-media img { transform: scale(1.04); }
+    .booth-body { padding: 24px 14px 14px; }
+    .booth-kicker {
+      display: inline-block;
+      padding: 4px 10px;
+      background: var(--navy);
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+    }
+    .booth-card h3 {
+      margin: 14px 0 8px;
+      font-size: 28px;
+      color: var(--navy);
+    }
+    .booth-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .booth-tags {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--line);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--red);
+      letter-spacing: 0.06em;
+    }
+
+    /* Scattered / Tilted Visual Identity Desk Spread */
+    .desk-spread {
+      position: relative;
+      min-height: 700px;
+      margin-top: 20px;
+      background: var(--paper-warm);
+      border: 1px solid var(--line);
+      padding: 48px;
+      overflow: hidden;
+    }
+    .desk-card {
+      position: absolute;
+      background: #fff;
+      padding: 12px 12px 18px;
+      box-shadow: 0 20px 45px rgba(20, 36, 58, 0.16);
+      border: 1px solid rgba(20, 36, 58, 0.08);
+      transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.4s ease, z-index 0s;
+      cursor: pointer;
+    }
+    .desk-card:hover {
+      z-index: 20 !important;
+      transform: rotate(0deg) scale(1.04) !important;
+      box-shadow: 0 30px 65px rgba(20, 36, 58, 0.26);
+    }
+    .desk-card img {
+      width: 100%;
+      object-fit: cover;
+    }
+    .desk-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--navy);
+    }
+    .desk-caption span {
+      color: var(--red);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+    }
+
+    /* Individual Card Positions */
+    .card-poster {
+      width: 36%;
+      left: 5%;
+      top: 48px;
+      transform: rotate(-3deg);
+      z-index: 3;
+    }
+    .card-poster img { aspect-ratio: 2 / 3; }
+
+    .card-flyer-front {
+      width: 32%;
+      left: 38%;
+      top: 90px;
+      transform: rotate(3.5deg);
+      z-index: 4;
+    }
+    .card-flyer-front img { aspect-ratio: 4 / 5; }
+
+    .card-flyer-back {
+      width: 34%;
+      right: 4%;
+      bottom: 48px;
+      transform: rotate(-2.5deg);
+      z-index: 2;
+    }
+    .card-flyer-back img { aspect-ratio: 4 / 5; }
+
+    /* Motion Stories */
+    .film-section {
+      background: var(--navy);
+      color: var(--paper);
+    }
+    .film-section h2 { color: var(--paper); }
+    .film-section .section-intro { color: rgba(244, 245, 242, 0.72); }
+    .film-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .film-card { margin: 0; }
+    .film-card video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #080f1b;
+      border: 2px solid rgba(213, 179, 106, 0.4);
+    }
+    .film-card figcaption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+    }
+    .film-card strong { color: var(--gold); font-size: 18px; }
+    .film-card span { color: rgba(244, 245, 242, 0.6); font-size: 11px; letter-spacing: 0.12em; }
+
+    /* Archive / Project Docs */
+    .archive-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .archive-link {
+      position: relative;
+      padding: 32px 24px;
+      border-right: 1px solid var(--line);
+      transition: background 0.2s ease;
+    }
+    .archive-link:last-child { border-right: 0; }
+    .archive-link:hover { background: var(--paper-warm); }
+    .archive-link .num {
+      color: var(--red);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+    }
+    .archive-link h3 {
+      margin: 12px 0 6px;
+      font-size: 22px;
+      color: var(--navy);
+    }
+    .archive-link p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .archive-link .arrow {
+      position: absolute;
+      right: 24px;
+      top: 32px;
+      color: var(--red);
+      font-size: 18px;
+    }
+
+    /* Closing Banner */
+    .closing {
+      padding: 88px 24px;
+      background: var(--red);
+      color: var(--paper);
+      text-align: center;
+    }
+    .closing small {
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+    }
+    .closing h2 {
+      margin: 14px 0;
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.15;
+    }
+    .closing p {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    footer {
+      padding: 28px 24px;
+      background: var(--navy-deep);
+      color: rgba(244, 245, 242, 0.7);
+      text-align: center;
+      font-size: 12px;
+    }
+    footer strong { color: var(--gold); }
+
+    /* Placeholder Fallback */
+    .ph {
+      min-height: 220px;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      background: #e3ded4;
+      border: 2px dashed #b5afa4;
+      color: #5c6268;
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+    }
+    .film-card .ph {
+      background: #0b1422;
+      border-color: rgba(255, 255, 255, 0.2);
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; text-align: left; }
+      .hero-art { margin-top: 24px; }
+      .facts-inner { grid-template-columns: 1fr 1fr; }
+      .fact { border-bottom: 1px solid var(--line); }
+      .section-head { grid-template-columns: 1fr; gap: 16px; }
+      .section-intro { justify-self: start; }
+      .booth-spread { grid-template-columns: 1fr; gap: 32px; }
+      .booth-card.right { margin-top: 0; }
+      .desk-spread {
+        min-height: auto;
+        padding: 28px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+      }
+      .desk-card {
+        position: static;
+        width: 100% !important;
+      }
+      .card-poster { transform: rotate(-1.2deg); }
+      .card-flyer-front { transform: rotate(1.2deg); }
+      .card-flyer-back { transform: rotate(-1deg); }
+      .film-grid, .archive-grid { grid-template-columns: 1fr; }
+      .archive-link { border-right: 0; border-bottom: 1px solid var(--line); }
+    }
+    @media (max-width: 600px) {
+      .nav-links a:not(.nav-cta) { display: none; }
+      .stamp-badge { width: 88px; height: 88px; font-size: 11px; right: -8px; bottom: 12px; }
+    }
+  </style>
 </head>
 <body>
-<header>
-  <h1>中興大學耶誕市集 Christmas Market</h1>
-  <p class="sub">2026 年 12 月 24 日（四）至 25 日（五）｜國立中興大學惠蓀堂外廣場</p>
-  <span class="badge">AI 團隊協作企劃・模擬專案</span>
-</header>
-<main>
-  <h2>企劃成果</h2>
-  <div class="cards">
-    <a class="card" href="https://github.com/ericericric/nchu-christmas-market-ai-team/blob/main/01-deliverables/企劃書.md"><b>活動企劃書</b>九章加三個附錄</a>
-    <a class="card" href="https://github.com/ericericric/nchu-christmas-market-ai-team/blob/main/01-deliverables/兩日流程表.md"><b>兩日流程表</b>12/24、12/25 逐時執行表</a>
-    <a class="card" href="https://github.com/ericericric/nchu-christmas-market-ai-team"><b>專案內容與過程</b>驗收、盲評與流程紀錄</a>
-  </div>
+  <div class="topline" aria-hidden="true"></div>
 
-  <h2>海報與宣傳單</h2>
-  <div class="gallery">
-    <figure><img data-file="media/poster.jpg" src="media/poster.jpg" alt="活動海報"><figcaption>活動海報</figcaption></figure>
-    <figure><img data-file="media/flyer-front.jpg" src="media/flyer-front.jpg" alt="宣傳單正面"><figcaption>宣傳單正面</figcaption></figure>
-    <figure><img data-file="media/flyer-back.jpg" src="media/flyer-back.jpg" alt="宣傳單背面"><figcaption>宣傳單背面</figcaption></figure>
-  </div>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">雪</span>
+        <span class="brand-name">興大雪夜小鎮<span>NCHU CHRISTMAS MARKET</span></span>
+      </a>
+      <nav class="nav-links" aria-label="主選單">
+        <a href="#booths">主打攤位</a>
+        <a href="#gallery">視覺呈現</a>
+        <a href="#films">短影片</a>
+        <a class="nav-cta" href="#archive">企劃檔案 ↗</a>
+      </nav>
+    </div>
+  </header>
 
-  <h2>兩個主打攤短影片</h2>
-  <div class="videos">
-    <figure><video data-file="media/p8.mp4" src="media/p8.mp4" controls playsinline preload="metadata"></video><figcaption>P8 興大郵戳所</figcaption></figure>
-    <figure><video data-file="media/p4.mp4" src="media/p4.mp4" controls playsinline preload="metadata"></video><figcaption>P4 雪夜信箱熱可可舖</figcaption></figure>
-  </div>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <p class="eyebrow">2026 Winter Night Market</p>
+          <h1>興大<br>雪夜小鎮<span>Christmas Market 2026</span></h1>
+          <p class="hero-copy">
+            24 座木屋攤位、暖黃燈串與限定冬夜郵戳。今年耶誕，惠蓀堂外廣場化為一座雪夜小鎮，邀請你寫下一封信、捧起一杯熱可可，把冬夜的溫度寄給重要的人。
+          </p>
+          <div class="hero-meta">
+            <div class="meta-item"><small>DATE</small><strong>2026.12.24 (四) — 12.25 (五)</strong></div>
+            <div class="meta-item"><small>VENUE</small><strong>國立中興大學・惠蓀堂外廣場</strong></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-poster-wrap">
+            <img data-file="media/poster.jpg" src="media/poster.jpg" alt="中興大學耶誕市集活動主視覺海報">
+            <div class="stamp-badge">WINTER<br>EDITION<small>TAICHUNG 2026</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <h2>AI 團隊怎麼做出來的</h2>
-  <ol>
-    <li>情境設定書：把場地與營運條件寫成編號假設，最後整理成待確認事項。</li>
-    <li>攤位發想：四個類別各 2 個原型，共 8 個。</li>
-    <li>盲評：原型匿名，三位模型評審加老闆打分。</li>
-    <li>主打攤討論：四個角色兩輪辯論，老闆裁決，選出郵戳所與熱可可舖。</li>
-    <li>全案規劃：獨立規劃、交叉檢視、整合、修正，審查官三輪驗收。</li>
-    <li>圖片與影片提示詞：只拍物件與場地，無人物。</li>
-  </ol>
-</main>
-<footer>本專案內容由 AI 生成，場地、許可與數字皆為模擬假設。</footer>
-<script>
-function ph(el){var d=document.createElement('div');d.className='ph';d.textContent='尚未上傳：'+el.dataset.file;el.replaceWith(d);}
-document.querySelectorAll('[data-file]').forEach(function(el){
-  el.addEventListener('error',function(){ph(el)},{once:true});
-  if(el.tagName==='IMG'&&el.complete&&el.naturalWidth===0)ph(el);
-});
-</script>
+    <section class="quick-facts" aria-label="活動資訊">
+      <div class="facts-inner">
+        <div class="fact"><small>DAY 01</small><strong>12.24 14:00–21:30</strong></div>
+        <div class="fact"><small>DAY 02</small><strong>12.25 11:00–21:00</strong></div>
+        <div class="fact"><small>STALLS</small><strong>24 攤・闖關尋信</strong></div>
+        <div class="fact"><small>ADMISSION</small><strong>免費入場</strong></div>
+      </div>
+    </section>
+
+    <section class="booths" id="booths">
+      <div class="section">
+        <div class="section-head">
+          <div>
+            <span class="section-index">01 / FEATURED STALLS</span>
+            <h2>雪夜裡的<br>兩間主打店</h2>
+          </div>
+          <p class="section-intro">
+            以「寄出一封冬日的信」與「捧起一杯熱可可」作為市集雙主軸，讓每個駐足的夜晚，都有可以帶走的紀念。
+          </p>
+        </div>
+
+        <div class="booth-spread">
+          <article class="booth-card left">
+            <div class="booth-media">
+              <img data-file="media/flyer-back.jpg" src="media/flyer-back.jpg" alt="P8 興大郵戳所">
+            </div>
+            <div class="booth-body">
+              <span class="booth-kicker">P8 · POSTAL EXPERIENCE</span>
+              <h3>興大郵戳所</h3>
+              <p>一戳，把雪夜寄走。惠蓀堂限定郵戳每日限量壓印，搭配奶油白與深藍明信片，現場採號取件。</p>
+              <div class="booth-tags">限定郵戳 ・ 明信片 ・ 號碼牌制</div>
+            </div>
+          </article>
+
+          <article class="booth-card right">
+            <div class="booth-media">
+              <img data-file="media/flyer-front.jpg" src="media/flyer-front.jpg" alt="P4 雪夜信箱熱可可舖">
+            </div>
+            <div class="booth-body">
+              <span class="booth-kicker">P4 · HOT COCOA BAR</span>
+              <h3>雪夜信箱熱可可舖</h3>
+              <p>雪夜降溫，可可升溫。現沖熱可可佐棉花糖，以莓果紅、薄荷綠與古金色標區分風味，暖手更暖心。</p>
+              <div class="booth-tags">現沖熱可可 ・ 口味色標 ・ 棉花糖</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-head">
+        <div>
+          <span class="section-index">02 / VISUAL IDENTITY</span>
+          <h2>海報與<br>宣傳視覺</h2>
+        </div>
+        <p class="section-intro">
+          以深藍夜色、雪白、郵政紅、松針綠與古金色構築小鎮視覺，透過錯落層疊的海報與宣傳單，延伸一致的冬夜氛圍。
+        </p>
+      </div>
+
+      <div class="desk-spread">
+        <figure class="desk-card card-poster">
+          <img data-file="media/poster.jpg" src="media/poster.jpg" alt="中興大學耶誕市集主視覺海報">
+          <figcaption class="desk-caption"><strong>主視覺海報</strong><span>POSTER / 2:3</span></figcaption>
+        </figure>
+        <figure class="desk-card card-flyer-front">
+          <img data-file="media/flyer-front.jpg" src="media/flyer-front.jpg" alt="耶誕市集宣傳單正面">
+          <figcaption class="desk-caption"><strong>宣傳單正面</strong><span>FLYER / FRONT</span></figcaption>
+        </figure>
+        <figure class="desk-card card-flyer-back">
+          <img data-file="media/flyer-back.jpg" src="media/flyer-back.jpg" alt="耶誕市集宣傳單背面">
+          <figcaption class="desk-caption"><strong>宣傳單背面</strong><span>FLYER / BACK</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="film-section" id="films">
+      <div class="section">
+        <div class="section-head">
+          <div>
+            <span class="section-index">03 / MOTION STORIES</span>
+            <h2>主打攤位<br>動態影像</h2>
+          </div>
+          <p class="section-intro">
+            聚焦於木屋陳設、郵戳壓印與熱可可蒸氣，記錄雪夜小鎮最純粹的物件溫度。
+          </p>
+        </div>
+        <div class="film-grid">
+          <figure class="film-card">
+            <video data-file="media/p8.mp4" src="media/p8.mp4" controls playsinline preload="metadata"></video>
+            <figcaption><strong>P8 興大郵戳所</strong><span>POSTAL EXPERIENCE</span></figcaption>
+          </figure>
+          <figure class="film-card">
+            <video data-file="media/p4.mp4" src="media/p4.mp4" controls playsinline preload="metadata"></video>
+            <figcaption><strong>P4 雪夜信箱熱可可舖</strong><span>HOT COCOA BAR</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="archive">
+      <div class="section-head">
+        <div>
+          <span class="section-index">04 / PROJECT ARCHIVE</span>
+          <h2>活動企劃<br>與執行檔案</h2>
+        </div>
+        <p class="section-intro">
+          完整活動企劃書、兩日逐時流程表與執行紀錄皆已公開於 GitHub 專案庫中。
+        </p>
+      </div>
+      <div class="archive-grid">
+        <a class="archive-link" href="https://github.com/ericericric/nchu-christmas-market-ai-team/blob/main/01-deliverables/企劃書.md" target="_blank" rel="noopener">
+          <span class="num">01</span>
+          <h3>活動企劃書</h3>
+          <p>九章完整企劃內容與附錄規格</p>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="archive-link" href="https://github.com/ericericric/nchu-christmas-market-ai-team/blob/main/01-deliverables/兩日流程表.md" target="_blank" rel="noopener">
+          <span class="num">02</span>
+          <h3>兩日流程表</h3>
+          <p>12 月 24 日、25 日逐時執行安排</p>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="archive-link" href="https://github.com/ericericric/nchu-christmas-market-ai-team" target="_blank" rel="noopener">
+          <span class="num">03</span>
+          <h3>GitHub 專案庫</h3>
+          <p>查看完整原始碼與素材檔案</p>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="closing">
+      <small>COME FIND YOUR WINTER LETTER</small>
+      <h2>來興大雪夜小鎮，找你的雪夜信件。</h2>
+      <p>2026.12.24 – 12.25 ｜ 國立中興大學惠蓀堂外廣場</p>
+    </section>
+  </main>
+
+  <footer>
+    <strong>NCHU CHRISTMAS MARKET 2026</strong> 國立中興大學耶誕市集活動展示頁面
+  </footer>
+
+  <script>
+    function replaceWithPlaceholder(el) {
+      if (!el || !el.parentNode) return;
+      const box = document.createElement("div");
+      box.className = "ph";
+      box.textContent = "尚未放入檔案：" + (el.dataset.file || "media file");
+      el.replaceWith(box);
+    }
+
+    document.querySelectorAll("[data-file]").forEach((el) => {
+      el.addEventListener("error", () => replaceWithPlaceholder(el), { once: true });
+      if (el.tagName === "IMG" && el.complete && el.naturalWidth === 0) {
+        replaceWithPlaceholder(el);
+      }
+    });
+  </script>
 </body>
 </html>
